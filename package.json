@@ -1,0 +1,22 @@
+{
+  "name": "assignment-8-server-production",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assignment 8 Social Development Events API with StudyCircle compatibility routes",
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "check": "node --check index.js && node --check src/app.js && node --check src/routes/events.js && node --check src/routes/groups.js && node --check src/routes/group-user.js && node --check src/routes/products.js && node --check src/routes/legacy.js && node --check src/middleware/auth.js && node --check src/config/db.js && node --check src/config/env.js && node --check src/utils/validation.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jose": "^6.2.18",
+    "mongodb": "^7.9.1"
+  }
+}
