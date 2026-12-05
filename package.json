@@ -5,7 +5,9 @@
   "description": "Assignment 8 Social Development Events API with StudyCircle compatibility routes",
   "type": "module",
   "main": "index.js",
-  "engines": { "node": ">=20.19.0" },
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",
